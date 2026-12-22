@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 2026-12-22
+  Changes:
+    - First Mod Portal release for Factorio 2.1.
+    - Move storage research to red and green science, with ten seconds per research unit.
+    - Use early materials and support both item and fluid storage, including the Continued editions.
